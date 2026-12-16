@@ -1,0 +1,62 @@
+[
+  {
+    "sayfa": "erzurum-hali-yikama",
+    "logo": "VIP",
+    "firma": "VIP Halı Yıkama",
+    "bolge": "Erzurum / Merkez",
+    "telefon": "5326244625",
+    "web": "https://www.viphaliyikama.com/",
+    "puan": "5,0",
+    "yorum": 24,
+    "harita": "https://www.google.com/maps/search/?api=1&query=VIP+Hali+Yikama+Erzurum&query_place_id=ChIJsdZ1OdFfbkAR57h8NMBXBKM",
+    "hizmetler": [
+      "Halı Yıkama",
+      "Koltuk Yıkama",
+      "Yatak Yıkama",
+      "Yorgan Yıkama",
+      "Battaniye Yıkama",
+      "Stor Perde Yıkama"
+    ],
+    "detay": "Erzurum'da profesyonel halı ve ev tekstili temizliği."
+  },
+  {
+    "sayfa": "besiktas-hali-yikama",
+    "logo": "ÇAKIR",
+    "firma": "Çakır Halı Yıkama",
+    "bolge": "İstanbul / Beşiktaş",
+    "telefon": "5317607257",
+    "web": "https://www.cakirhaliyikama.com/",
+    "puan": "4,9",
+    "yorum": 32,
+    "harita": "https://share.google/VC39JRajiJhLPKUxK",
+    "hizmetler": [
+      "Halı Yıkama",
+      "Koltuk Yıkama",
+      "Yatak Yıkama",
+      "Yorgan Yıkama",
+      "Battaniye Yıkama",
+      "Stor Perde Yıkama"
+    ],
+    "detay": "Sarıyer merkezli, Beşiktaş ve çevresinde halı yıkama hizmeti."
+  },
+  {
+    "sayfa": "besiktas-hali-yikama",
+    "logo": "NİRVANA",
+    "firma": "Nirvana Halı Yıkama",
+    "bolge": "İstanbul / Beşiktaş",
+    "telefon": "5302833425",
+    "web": "https://www.nirvanahaliyikama.com/",
+    "puan": "",
+    "yorum": 0,
+    "harita": "",
+    "hizmetler": [
+      "Halı Yıkama",
+      "Leke Kontrolü",
+      "Toz Alma",
+      "Profesyonel Yıkama",
+      "Kontrollü Kurutma",
+      "Servis ve Teslimat"
+    ],
+    "detay": "Beşiktaş ve çevresinde profesyonel halı yıkama hizmeti."
+  }
+]
