@@ -1,15 +1,10 @@
 [
   {
     "sayfa": "erzurum-hali-yikama",
-    "sayfalar": [
-      "erzurum-hali-yikama",
-      "erzurum-aziziye-hali-yikama",
-      "erzurum-palandoken-hali-yikama",
-      "erzurum-yakutiye-hali-yikama"
-    ],
     "logo": "VIP",
     "firma": "VIP Halı Yıkama",
     "bolge": "Erzurum / Merkez",
+    "ilceler": ["Aziziye", "Palandöken", "Yakutiye"],
     "telefon": "5326244625",
     "web": "https://www.viphaliyikama.com/",
     "puan": "5,0",
@@ -23,16 +18,14 @@
       "Battaniye Yıkama",
       "Stor Perde Yıkama"
     ],
-    "detay": "Erzurum'da Aziziye, Palandöken ve Yakutiye bölgelerinde profesyonel halı ve ev tekstili temizliği."
+    "detay": "Erzurum Aziziye, Palandöken ve Yakutiye bölgelerinde profesyonel halı ve ev tekstili temizliği."
   },
   {
     "sayfa": "besiktas-hali-yikama",
-    "sayfalar": [
-      "besiktas-hali-yikama"
-    ],
     "logo": "ÇAKIR",
     "firma": "Çakır Halı Yıkama",
     "bolge": "İstanbul / Beşiktaş",
+    "ilceler": ["Beşiktaş"],
     "telefon": "5317607257",
     "web": "https://www.cakirhaliyikama.com/",
     "puan": "4,9",
@@ -50,12 +43,10 @@
   },
   {
     "sayfa": "besiktas-hali-yikama",
-    "sayfalar": [
-      "besiktas-hali-yikama"
-    ],
     "logo": "NİRVANA",
     "firma": "Nirvana Halı Yıkama",
     "bolge": "İstanbul / Beşiktaş",
+    "ilceler": ["Beşiktaş"],
     "telefon": "5302833425",
     "web": "https://www.nirvanahaliyikama.com/",
     "puan": "",
