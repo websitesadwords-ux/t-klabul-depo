@@ -1,6 +1,12 @@
 [
   {
     "sayfa": "erzurum-hali-yikama",
+    "sayfalar": [
+      "erzurum-hali-yikama",
+      "erzurum-aziziye-hali-yikama",
+      "erzurum-palandoken-hali-yikama",
+      "erzurum-yakutiye-hali-yikama"
+    ],
     "logo": "VIP",
     "firma": "VIP Halı Yıkama",
     "bolge": "Erzurum / Merkez",
@@ -17,10 +23,13 @@
       "Battaniye Yıkama",
       "Stor Perde Yıkama"
     ],
-    "detay": "Erzurum'da profesyonel halı ve ev tekstili temizliği."
+    "detay": "Erzurum'da Aziziye, Palandöken ve Yakutiye bölgelerinde profesyonel halı ve ev tekstili temizliği."
   },
   {
     "sayfa": "besiktas-hali-yikama",
+    "sayfalar": [
+      "besiktas-hali-yikama"
+    ],
     "logo": "ÇAKIR",
     "firma": "Çakır Halı Yıkama",
     "bolge": "İstanbul / Beşiktaş",
@@ -41,6 +50,9 @@
   },
   {
     "sayfa": "besiktas-hali-yikama",
+    "sayfalar": [
+      "besiktas-hali-yikama"
+    ],
     "logo": "NİRVANA",
     "firma": "Nirvana Halı Yıkama",
     "bolge": "İstanbul / Beşiktaş",
