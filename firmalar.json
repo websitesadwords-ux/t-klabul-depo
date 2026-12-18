@@ -206,5 +206,26 @@
       "Kombi Servisi",
       "Petek Temizleme"
     ]
+  },
+  {
+    "sayfa": "kagithane-hali-yikama",
+    "logo": "D",
+    "firma": "Durucan Halı Yıkama",
+    "bolge": "İstanbul / Kağıthane",
+    "ilceler": [
+      "Kağıthane"
+    ],
+    "telefon": "5322451320",
+    "web": "https://www.durucanhaliyikama.com/",
+    "puan": "",
+    "yorum": 0,
+    "harita": "",
+    "hizmetler": [
+      "Halı Yıkama",
+      "Koltuk Yıkama",
+      "Yatak Yıkama",
+      "Stor Perde Yıkama",
+      "Yorgan Yıkama"
+    ]
   }
 ]
