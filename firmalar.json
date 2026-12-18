@@ -36,7 +36,8 @@
     "firma": "Çakır Halı Yıkama",
     "bolge": "İstanbul / Beşiktaş",
     "ilceler": [
-      "Beşiktaş"
+      "Beşiktaş",
+      "Kağıthane"
     ],
     "telefon": "5317607257",
     "web": "https://www.cakirhaliyikama.com/",
@@ -51,7 +52,10 @@
       "Battaniye Yıkama",
       "Stor Perde Yıkama"
     ],
-    "detay": "Sarıyer merkezli, Beşiktaş ve çevresinde halı yıkama hizmeti."
+    "detay": "Sarıyer merkezli, Beşiktaş ve çevresinde halı yıkama hizmeti.",
+    "sayfalar": [
+      "kagithane-hali-yikama"
+    ]
   },
   {
     "sayfa": "besiktas-hali-yikama",
@@ -59,7 +63,8 @@
     "firma": "Nirvana Halı Yıkama",
     "bolge": "İstanbul / Beşiktaş",
     "ilceler": [
-      "Beşiktaş"
+      "Beşiktaş",
+      "Kağıthane"
     ],
     "telefon": "5302833425",
     "web": "https://www.nirvanahaliyikama.com/",
@@ -74,7 +79,10 @@
       "Kontrollü Kurutma",
       "Servis ve Teslimat"
     ],
-    "detay": "Beşiktaş ve çevresinde profesyonel halı yıkama hizmeti."
+    "detay": "Beşiktaş ve çevresinde profesyonel halı yıkama hizmeti.",
+    "sayfalar": [
+      "kagithane-hali-yikama"
+    ]
   },
   {
     "sayfa": "esenyurt-hali-yikama",
