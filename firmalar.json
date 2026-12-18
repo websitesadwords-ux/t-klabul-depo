@@ -1,6 +1,7 @@
 [
   {
     "sayfa": "erzurum-hali-yikama",
+    "sayfalar": ["aziziye-hali-yikama", "palandoken-hali-yikama", "yakutiye-hali-yikama"],
     "logo": "VIP",
     "firma": "VIP Halı Yıkama",
     "bolge": "Erzurum / Merkez",
