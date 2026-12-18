@@ -176,5 +176,27 @@
     "hizmetler": [
       "Halı Yıkama"
     ]
+  },
+  {
+    "sayfa": "erzurum-tesisat",
+    "logo": "UZMAN",
+    "firma": "Uzman Tesisat",
+    "bolge": "Erzurum",
+    "ilceler": [
+      "Aziziye",
+      "Palandöken",
+      "Yakutiye"
+    ],
+    "telefon": "5529333622",
+    "web": "https://www.erzurumuzmantesisat.com/",
+    "puan": "",
+    "yorum": 0,
+    "harita": "",
+    "hizmetler": [
+      "Tesisat",
+      "Gider Açma",
+      "Kombi Servisi",
+      "Petek Temizleme"
+    ]
   }
 ]
