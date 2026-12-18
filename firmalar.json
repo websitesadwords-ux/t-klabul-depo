@@ -75,5 +75,106 @@
       "Servis ve Teslimat"
     ],
     "detay": "Beşiktaş ve çevresinde profesyonel halı yıkama hizmeti."
+  },
+  {
+    "sayfa": "esenyurt-hali-yikama",
+    "logo": "ASLI",
+    "firma": "Aslı Halı Yıkama",
+    "bolge": "İstanbul / Esenyurt",
+    "ilceler": [
+      "Esenyurt"
+    ],
+    "telefon": "5345103136",
+    "web": "https://www.aslihaliyikamafab.com/",
+    "puan": "",
+    "yorum": 0,
+    "harita": "",
+    "hizmetler": [
+      "Halı Yıkama"
+    ]
+  },
+  {
+    "sayfa": "bayrampasa-hali-yikama",
+    "sayfalar": [
+      "eyupsultan-hali-yikama",
+      "gaziosmanpasa-hali-yikama",
+      "sultangazi-hali-yikama"
+    ],
+    "logo": "CEM",
+    "firma": "Cem Halı Yıkama",
+    "bolge": "İstanbul / Hizmet Bölgeleri",
+    "ilceler": [
+      "Bayrampaşa",
+      "Eyüpsultan",
+      "Gaziosmanpaşa",
+      "Sultangazi"
+    ],
+    "telefon": "5526183036",
+    "web": "",
+    "puan": "",
+    "yorum": 0,
+    "harita": "",
+    "hizmetler": [
+      "Halı Yıkama"
+    ]
+  },
+  {
+    "sayfa": "bayrampasa-hali-yikama",
+    "sayfalar": [
+      "eyupsultan-hali-yikama",
+      "gaziosmanpasa-hali-yikama",
+      "sultangazi-hali-yikama"
+    ],
+    "logo": "GÜLPAK",
+    "firma": "Acaylar Gülpak Halı Yıkama",
+    "bolge": "İstanbul / Hizmet Bölgeleri",
+    "ilceler": [
+      "Bayrampaşa",
+      "Eyüpsultan",
+      "Gaziosmanpaşa",
+      "Sultangazi"
+    ],
+    "telefon": "5384197537",
+    "web": "https://www.acaylargulpak.com/",
+    "puan": "",
+    "yorum": 0,
+    "harita": "",
+    "hizmetler": [
+      "Halı Yıkama"
+    ]
+  },
+  {
+    "sayfa": "eryaman-hali-yikama",
+    "logo": "MAYA",
+    "firma": "Maya Halı Yıkama",
+    "bolge": "Ankara / Eryaman",
+    "ilceler": [
+      "Eryaman"
+    ],
+    "telefon": "5395538720",
+    "web": "https://www.mayahaliyikama.com.tr/",
+    "puan": "",
+    "yorum": 0,
+    "harita": "",
+    "hizmetler": [
+      "Halı Yıkama"
+    ]
+  },
+  {
+    "sayfa": "eryaman-hali-yikama",
+    "logo": "SAFİR",
+    "firma": "Safir Halı Yıkama",
+    "bolge": "Ankara / Eryaman",
+    "ilceler": [
+      "Eryaman"
+    ],
+    "telefon": "5070429277",
+    "web": "https://ankarasafirhaliyikama.com/",
+    "puan": "",
+    "yorum": 0,
+    "harita": "",
+    "hizmetler": [
+      "Halı Yıkama"
+    ]
   }
 ]
